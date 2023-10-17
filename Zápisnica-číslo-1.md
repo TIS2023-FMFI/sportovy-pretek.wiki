@@ -1,6 +1,6 @@
 Poradové číslo stretnutia: 2.
 
-Dátum a čas: 13.11.2022 o 10:00.
+Dátum a čas: 10.10.2023 o 10:00.
 
 Účastníci: David Krchňavý, Czére Ákos, Ondrej Bublavý, Filip Barančík.
 
