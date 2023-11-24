@@ -1,6 +1,6 @@
 Poradové číslo stretnutia: 8.
 
-Dátum a čas: 24.11.2023 o 11:30.
+Dátum a čas: 21.11.2023 o 11:30.
 
 Účastníci: David Krchňavý, Czére Ákos, Ondrej Bublavý, Filip Barančík.
 
