@@ -1,4 +1,4 @@
-Poradové číslo stretnutia: 9.
+Poradové číslo stretnutia: 10.
 
 Dátum a čas: 5.12.2023 o 11:30.
 
